@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Webhook.Api/Webhook.Api.fsproj" />
+    <Project Path="src/Webhook.Core/Webhook.Core.fsproj" />
+  </Folder>
+</Solution>
