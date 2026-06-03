@@ -17,15 +17,6 @@ webhook/
         └── Program.fs         # rota POST /webhook, HTTPS em :5443
 ```
 
-### Por que Programação Funcional?
-
-| Conceito | Onde é aplicado |
-|---|---|
-| **Funções puras** | Toda lógica de validação em `Validation.fs` é sem efeitos colaterais |
-| **Tipos discriminados (DU)** | `ValidationResult<'a>` e `ValidationError` expressam estados sem null |
-| **Bind / Railway-oriented** | `runPipeline` encadeia validações com `bind`, parando no primeiro erro |
-| **Imutabilidade** | `WebhookPayload` é um record imutável |
-| **Pipeline operator** | `\|>` compõe as etapas de validação de forma legível |
 
 ## Funcionalidades
 
